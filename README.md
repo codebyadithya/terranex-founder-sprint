@@ -20,4 +20,5 @@ while building the first technical foundation of **TerraNex**.
 By the end of this sprint, I aim to build the first working prototype of TerraNex.
 
 ---
-Day 1 Started ✅
+Day 1 [✅]
+Day 2 [✅]
