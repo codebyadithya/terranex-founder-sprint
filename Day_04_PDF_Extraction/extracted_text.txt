@@ -1,0 +1,13 @@
+INVOICE 
+ 
+Invoice Number: INV-204 
+ 
+Company: GreenTech Pvt Ltd 
+ 
+Invoice Date: 28 July 2026 
+ 
+Electricity Usage: 1,250 kWh 
+ 
+Total Amount: Rs. 24,500 
+ 
+Payment Status: Paid 
