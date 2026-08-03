@@ -1,6 +1,6 @@
 # 🚀 TerraNex Founder Sprint
 
-Welcome to my 45-day learning journey.
+Welcome to my learning journey.
 
 ## About
 
@@ -22,3 +22,8 @@ By the end of this sprint, I aim to build the first working prototype of TerraNe
 ---
 Day 1 [✅]
 Day 2 [✅]
+Day 3 [✅]
+Day 4 [✅]
+Day 5 [✅]
+Day 6 [✅]
+Day 7 [✅]
