@@ -1,0 +1,16 @@
+[
+    {
+        "invoice_number": "INV-201",
+        "company": "GreenTech Pvt Ltd",
+        "electricity_usage": 1000,
+        "total_amount": 20000,
+        "carbon_emissions": 820.0
+    },
+    {
+        "invoice_number": "INV-202",
+        "company": "Eco Manufacturing",
+        "electricity_usage": 1500,
+        "total_amount": 30000,
+        "carbon_emissions": 1230.0
+    }
+]
