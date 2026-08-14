@@ -1,0 +1,4 @@
+Invoice Number: INV-501
+Company: Terra Manufacturing
+Electricity Usage: 1750 kWh
+Total Amount: 25000
