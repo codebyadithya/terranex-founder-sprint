@@ -1,0 +1,4 @@
+Invoice Number: INV-601
+Company: Green Manufacturing
+Electricity Usage: 1000 kWh
+Total Amount: 20000

@@ -1,0 +1,4 @@
+Invoice Number: INV-602
+Company: Eco Industries
+Electricity Usage: 1500 kWh
+Total Amount: 30000
