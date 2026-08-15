@@ -1,0 +1,12 @@
+from config import (
+    DATABASE_NAME,
+    ELECTRICITY_EMISSION_FACTOR,
+    DEFAULT_REPORTING_PERIOD,
+    DEFAULT_FACILITY_ID
+)
+
+
+print("Database:", DATABASE_NAME)
+print("Emission Factor:", ELECTRICITY_EMISSION_FACTOR)
+print("Reporting Period:", DEFAULT_REPORTING_PERIOD)
+print("Facility:", DEFAULT_FACILITY_ID)
